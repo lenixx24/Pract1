@@ -9,23 +9,32 @@
    <form action="#" method="POST">
 <fieldset>
   <legend>Особисті дані</legend>
+  <p>
       <label for="name">Ім'я:</label>
-      <input type="text" id="name" name="name" placeholder="Іван" required><br><br>
+      <input type="text" id="name" name="name" placeholder="Іван" required>
+  </p>
+  <p>
       <label for="sirname">Прізвище:</label>
-      <input type="text" id="surname" name="surname" placeholder="Іваненко" required><br><br>
-      <label for="birth_date">Дата народження:</label>
-      <input type="date" id="birth_date" name="birth_date" required><br><br>
+      <input type="text" id="surname" name="surname" placeholder="Іваненко" required>
+  </p>
+    <p><label for="birth_date">Дата народження:</label>
+      <input type="date" id="birth_date" name="birth_date" required><br>
+    </p>
 </fieldset>
 <fieldset>
   <legend>Вхід в аккаунт</legend>
+  <div>
       <label for="email">Електронна пошта:</label>
-      <input type="email" id="email" name="email" placeholder="example@example.com" required><br><br>
-
+      <input type="email" id="email" name="email" placeholder="example@example.com" required>
+  </div>
+  <div>
       <label for="password">Пароль:</label>
-      <input type="password" id="password" name="password" placeholder="Введіть пароль" minlength="8" required><br><br>
-      <label for="confirm_password">Підтвердіть пароль:</label>
-      <input type="password" id="confirm_password" name="confirm_password" placeholder="Підтвердіть пароль" minlength="8" required><br>
-</fieldset>
+      <input type="password" id="password" name="password" placeholder="Введіть пароль" minlength="8" required>
+  </div>  
+    <div>  <label for="confirm_password">Підтвердіть пароль:</label>
+      <input type="password" id="confirm_password" name="confirm_password" placeholder="Підтвердіть пароль" minlength="8" required>
+    </div>
+    </fieldset>
 <fieldset>
   <legend>Спеціальність</legend>
       <label for="specialty">Оберіть спеціальність:</label>
@@ -33,12 +42,13 @@
         <option value="software_engineering">Інженерія програмного забезпечення</option>
         <option value="applied_mathematics">Прикладна математика</option>
         <option value="cybersecurity">Кібербезпека</option>
-      </select><br><br>
+      </select>
      </fieldset>
 <fieldset>
   <legend>Згода на обробку даних</legend>
+
       <label for="agreement">Підвердіть згоду на обробку персональних даних</label>
-      <input type="checkbox" id="agreement" name="agreement" required><br><br>
+      <input type="checkbox" id="agreement" name="agreement" required>
 </fieldset>
       <button type="submit">Зареєструватися</button>
     
