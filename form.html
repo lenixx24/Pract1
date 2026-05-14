@@ -2,9 +2,39 @@
 <html lang="uk">
   <head>
     <meta charset="UTF-8">
-    <title></title>
+    <title>Реєстрація на курс</title>
   </head>
   <body>
-   
+   <form action="#" method="POST">
+
+      <label for="name">Ім'я:</label>
+      <input type="text" id="name" name="name" placeholder="Іван" required><br>
+      <label for="sirname">Прізвище:</label>
+      <input type="text" id="surname" name="surname" placeholder="Іваненко" required><br>
+
+      <label for="email">Електронна пошта:</label>
+      <input type="email" id="email" name="email" placeholder="example@example.com" required><br>
+
+      <label for="password">Пароль:</label>
+      <input type="password" id="password" name="password" placeholder="Введіть пароль" required><br>
+      <label for="confirm_password">Підтвердіть пароль:</label>
+      <input type="password" id="confirm_password" name="confirm_password" placeholder="Підтвердіть пароль" required><br>
+
+      <label for="birth_date">Дата народження:</label>
+      <input type="date" id="birth_date" name="birth_date" required><br>
+
+      <label for="specialty">Оберіть спеціальність:</label>
+      <select id="specialty" name="specialty" required>
+        <option value="software_engineering">Інженерія програмного забезпечення</option>
+        <option value="applied_mathematics">Прикладна математика</option>
+        <option value="cybersecurity">Кібербезпека</option>
+      </select><br>
+
+      <label for="agreement">Підвердіть згоду з правилами</label>
+      <input type="checkbox" id="agreement" name="agreement" required><br>
+
+      <button type="submit">Зареєструватися</button>
+    
+    </form>
   </body>
 </html>
