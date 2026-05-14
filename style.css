@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+  font: 16px Times New Roman, sans-serif;
+}
+legend{
+  font-weight: bold;
+  font-size: 1.2em;
+}
+fieldset {
+  border: 2px solid #020166;
+  border-radius: 5px;
+  padding: 15px;
+  margin: 15px;
+}
+button {
+  background-color: #020166;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+button:hover {
+  background-color: #1c1a89;
+  color: #fff;
+  cursor: pointer;
+}
+div {
+  margin: 10px 0;
+}
